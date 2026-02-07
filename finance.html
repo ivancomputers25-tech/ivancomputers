@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVAN COMPUTER SERVICES AINA - Finance</title>
+    <link rel="stylesheet" href="css/finance.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /></head>
+<body>
+    <header>
+    <center><h2>IVAN COMPUTER SERVICES AINA</h2></center>
+    </header>
+    <div id="sidebar">
+        <ul>
+            <li><a href="Dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            <li><a href="sales.html"><i class="fas fa-shopping-cart"></i> Sales</a></li>
+            <li><a href="manage sales.html"><i class="fas fa-cog"></i> Manage Sales</a></li>
+            <li><a href="finance.html"><i class="fas fa-money-bill"></i> Finance</a></li>
+            <li><a href="manage finance.html"><i class="fas fa-cog"></i> Manage Finance</a></li>
+            <li><a href="report.html"><i class="fas fa-file-alt"></i> Report</a></li>
+            <li><a href="ledger.html"><i class="fas fa-book"></i> Ledger</a></li>
+            <li id="btn" style="cursor: pointer;"><i class="fas fa-sign-out-alt"></i> Logout</li></ul>
+    </div>
+    <div id="message">
+        <p>Are you sure you want to log out ?</p>
+        <p id="confirm"><a href="login.html">Yes</a><span class="no"><a href="dashboard.html">Cancel</a></span></p>
+    </div>
+    <div class="main-content">
+        <h2>Finance</h2>
+        <button id="link">View links</button>
+        <form id="finance-form">
+            <label for="date-issue">Date of Issue:</label>
+            <input type="date" id="date-issue" name="date-issue"><br><br>
+            <label for="amount-signed">Amount Signed:</label>
+            <input type="number" id="amount-signed" name="amount-signed"><br><br>
+            <label for="payment-method">Form of Payment:</label>
+            <select id="payment-method" name="payment-method">
+                <option value="Cash">Cash</option>
+                <option value="Bank Transfer">Bank Transfer</option>
+                <option value="Mobile Money">Mobile Money</option>
+            </select><br><br>
+            <label for="product-paid">Product Paid For:</label>
+            <input type="text" id="product-paid" name="product-paid"><br><br>
+            <label for="quantity-product">Quantity of Product:</label>
+            <input type="number" id="quantity-product" name="quantity-product"><br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="javascript/finance.js"></script>
+</body>
+</html>

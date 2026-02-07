@@ -1,0 +1,461 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#link {
+    float: right;
+    margin-top: -50px;
+    border-radius: 8px;
+    margin-right: 50%;
+    cursor: pointer;
+    background-color: rgb(248, 98, 98);
+    border: none;
+    display: none;
+}
+
+header {
+    background-color: #414242;
+    position:fixed;
+    width: 100%;
+    margin-top: -40px;
+    color: #fff;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    z-index: 999;
+}
+
+.modal button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#yes-btn {
+    background-color: #4CAF50;
+    color: #fff;
+    width: 30%;
+}
+
+#cancel-btn {
+    background-color: #f44336;
+    color: #fff;
+    width: 30%;
+}
+
+#sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #414242;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#sidebar h2 {
+    margin-top: 0;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 40%;
+}
+
+#sidebar li {
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+#sidebar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    position: relative;
+    margin-top: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 28%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#total-sales-card {
+    background-color: #ffcccc;
+}
+
+#total-finance-card {
+    background-color: #ccffcc;
+}
+
+#profit-card {
+    background-color: #ccccff;
+}
+
+.charts {
+    display: block;
+    justify-content: space-between;
+}
+
+#sales-chart, #finance-chart {
+    width: 40%;
+    height: 300px;
+    margin: 16px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+}
+input[type="number"] {
+    border: 1px solid #ddd;
+    outline: none;
+    padding: 12px;
+    width: 40%;
+}
+button {
+    background-color: dodgerblue;
+    color: #fff;
+    padding: 12px;
+    width: 10%;
+    border: 1px solid dodgerblue;
+}
+
+
+/* Tablets */
+@media (max-width: 1024px) {
+   body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #414242;
+    position:fixed;
+    width: 100%;
+    margin-top: -80px;
+    color: #fff;
+    font-size: 25px;
+    z-index: 999;
+}
+
+#message {
+    background-color: white;
+    color: black;
+    margin: -10% 0 0 30%;
+    padding: 10px 20px;
+    z-index: 999;
+    position: absolute;
+    border-radius: 6px;
+    font-size: 20px;
+    box-shadow: #ccccff;
+    border: 1px solid dodgerblue;
+    display: none;
+}
+
+#confirm a{
+    text-decoration: none;
+    font-size: 18px;
+    color: green;
+    font-weight: 600;
+}
+#confirm .no a{
+    color: red;
+    margin-left: 60%;
+}
+
+#sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #414242;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 8px;
+    left: 0;
+}
+
+#sidebar h2 {
+    margin-top: 0;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 40%;
+}
+
+#sidebar li {
+    margin-bottom: 16px;
+    font-size: 25px;
+}
+
+#sidebar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    position: relative;
+    margin-top: 80px;
+}
+
+.main-content h2 {
+    font-size: 30px;
+    color: rgb(46, 47, 48);
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 28%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-right: 20px;
+}
+
+#total-sales-card {
+    background-color: #f79b9b;
+    font-size: 28px;
+}
+
+#total-finance-card {
+    background-color: #6eff6e;
+    font-size: 28px;
+}
+
+#profit-card {
+    background-color: #8888eb;
+    font-size: 28px;
+}
+
+.charts {
+    display: block;
+    justify-content: space-between;
+}
+
+#sales-chart, #finance-chart {
+    width: 80%;
+    height: 300px;
+    margin: 16px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+}
+input[type="number"] {
+    border: 1px solid #ddd;
+    outline: none;
+    padding: 20px;
+    width: 60%;
+    font-size: 25px;
+}
+button {
+    background-color: dodgerblue;
+    color: #fff;
+    padding: 20px;
+    width: 20%;
+    border: 1px solid dodgerblue;
+    font-size: 25px;
+}
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #414242;
+    position:fixed;
+    width: 100%;
+    margin-top: -40px;
+    color: #fff;
+    display: block;
+    z-index: 999;
+}
+
+#message {
+    background-color: white;
+    color: black;
+    margin: 60% 0 0 5%;
+    padding: 10px 20px;
+    z-index: 999;
+    position: absolute;
+    border-radius: 6px;
+    font-size: 20px;
+    box-shadow: #ccccff;
+    border: 1px solid dodgerblue;
+    display: none;
+}
+
+#confirm a{
+    text-decoration: none;
+    font-size: 18px;
+    color: green;
+    font-weight: 600;
+}
+#confirm .no a{
+    color: red;
+    margin-left: 60%;
+}
+
+
+#link {
+    float: right;
+    margin-top: -65px;
+    border-radius: 8px;
+    margin-right: 5%;
+    cursor: pointer;
+    background-color: rgb(248, 98, 98);
+    border: none;
+    display: block;
+    width: 40%;
+}
+
+header h2 {
+    margin-left: -16%;
+    font-size: 80%;
+}
+#sidebar {
+    width: 200px;
+    height: 60vh;
+    background-color: #414242;
+    color: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 60px;
+    left: 70px;
+    z-index: 999;
+    opacity: 999;
+    display: none;
+}
+
+#sidebar h2 {
+    margin-top: 0;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10%;
+}
+
+#sidebar li {
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+#sidebar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.main-content {
+    margin-left: 0;
+    padding: 20px;
+    position: relative;
+    margin-top: 40px;
+}
+
+.main-content h2 {
+    font-weight: 400;
+}
+
+.cards {
+    display: block;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 86%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 16px;
+}
+
+#total-sales-card {
+    background-color: #ec2c2c;
+    font-weight: 400;
+}
+
+#total-finance-card {
+    background-color: #3bee3b;
+}
+
+#profit-card {
+    background-color: #1c1cb8;
+}
+
+.charts {
+    display: block;
+    justify-content: space-between;
+}
+
+#sales-chart, #finance-chart {
+    width: 90%;
+    height: 300px;
+    margin-left: 0px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+}
+input[type="number"] {
+    border: 1px solid #ddd;
+    outline: none;
+    padding: 12px;
+    width: 65%;
+}
+button {
+    background-color: dodgerblue;
+    color: #fff;
+    padding: 12px;
+    width: 25%;
+    border: 1px solid dodgerblue;
+}
+
+}

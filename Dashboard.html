@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVAN COMPUTER SERVICES AINA - Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /><body>
+    <header>
+        <center><h2>IVAN COMPUTER SERVICES AINA</h2></center>
+    </header>
+    <div id="sidebar">
+        <ul>
+            <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="sales.html"><i class="fas fa-shopping-cart"></i> Sales</a></li>
+            <li><a href="manage sales.html"><i class="fas fa-cog"></i> Manage Sales</a></li>
+            <li><a href="finance.html"><i class="fas fa-money-bill"></i> Finance</a></li>
+            <li><a href="manage finance.html"><i class="fas fa-cog"></i> Manage Finance</a></li>
+            <li><a href="report.html"><i class="fas fa-file-alt"></i> Report</a></li>
+            <li><a href="ledger.html"><i class="fas fa-book"></i> Ledger</a></li>
+            <li id="logout-btn" style="cursor: pointer;"><i class="fas fa-sign-out-alt"></i> Logout</li>
+        </ul>
+    </div>
+       <div id="logout-modal" class="modal">
+        <p>Are you sure you want to log out?</p>
+        <button id="yes-btn">Yes</button>
+        <button id="cancel-btn">Cancel</button>
+    </div>
+    <div class="main-content">
+        <h2>Dashboard</h2>
+        <button id="link">View links</button>
+        <div class="cards">
+            <div class="card" id="total-sales-card">
+                <i class="fas fa-shopping-cart" style="font-size: 40px;"></i>
+                <h3>Total Sales</h3>
+                <p id="total-sales"></p>
+            </div>
+            <div class="card" id="total-finance-card">
+                <i class="fas fa-money-bill" style="font-size: 40px;"></i>
+                <h3>Total Finance</h3>
+                <p id="total-finance"></p>
+            </div>
+            <div class="card" id="profit-card">
+                <i class="fas fa-tachometer-alt" style="font-size: 40px;"></i>
+                <h3>Profit</h3>
+                <p id="profit"></p>
+            </div>
+        </div>
+        <input type="number" id="year-input" placeholder="Enter year to search graph">
+        <button id="search-btn">Search</button>
+        <div class="charts">
+            <canvas id="sales-chart"></canvas>
+            <canvas id="finance-chart"></canvas>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="javascript/dashboard.js"></script>
+</body>
+</html>
